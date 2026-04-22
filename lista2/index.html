@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Organiza+</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <img src="logo11.png" alt="foto logo" width="150">
+
+  <nav>
+    <a href="#sobrenos">Sobre Nós</a>
+    <a href="#lista">Criar Lista</a>
+    <a href="#orcamento">Orçamento</a>
+  </nav>
+</header>
+
+<section class="topo" id="inicio">
+  <img src="logo22.png" alt="logo2" width="500">
+</section>
+
+<section class="tarefas" id="lista">
+  <h1>Lista de Tarefas</h1>
+
+  <div class="box">
+
+    <div class="inputs">
+      <input type="text" id="nome" placeholder="Nome da Tarefa">
+      <input type="number" id="horas" placeholder="Horas">
+      <input type="number" id="valorHora" placeholder="Valor por Hora (R$)">
+      <button onclick="adicionarTarefa()">Adicionar</button>
+    </div>
+
+    <div id="listaTarefas"></div>
+
+    <select id="urgencia">
+      <option value="0">Sem urgência</option>
+      <option value="20">Urgência (+20%)</option>
+      <option value="50">Muita urgência (+50%)</option>
+    </select>
+
+    <button class="calcular" onclick="calcular()">Calcular Orçamento</button>
+
+  </div>
+</section>
+
+<section class="orcamento" id="orcamento">
+  <h1>Orçamento Final</h1>
+
+  <div class="box2">
+    <h2>Orçamento do Projeto</h2>
+
+    <div id="resultado"></div>
+
+    <h2 id="total">Total do Projeto: R$ 0,00</h2>
+
+    <button onclick="voltar()">Voltar</button>
+  </div>
+</section>
+
+<section class="topo" id="sobrenos">
+  <div class="cards">
+
+    <div class="card">
+      <img src="alvo1.png" class="icone">
+      <p>
+        Nosso objetivo é organizar tarefas, otimizar tempo e facilitar o cálculo de orçamentos de forma prática.
+      </p>
+    </div>
+
+    <div class="card">
+      <img src="produtividade1.png" class="icone">
+      <p>
+        Plataforma moderna e intuitiva, criada para melhorar a produtividade pessoal e profissional.
+      </p>
+    </div>
+
+    <div class="card">
+      <img src="planejamento1.png" class="icone">
+      <p>
+        Controle suas atividades, acompanhe custos e planeje projetos com mais eficiência.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<script src="scripts.js"></script>
+</body>
+</html>
